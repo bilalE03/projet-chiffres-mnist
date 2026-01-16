@@ -1,0 +1,5 @@
+streamlit
+numpy
+scikit-learn
+streamlit-drawable-canvas
+opencv-python-headless
